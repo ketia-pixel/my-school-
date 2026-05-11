@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - ESSA NYARUGUNGA</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@300;400;500;600&display=swap');
+
+        body {
+            
+            font-family: 'Inter', sans-serif;
+            transition: all 0.5s;
+        }
+/* LIGHT MODE */
+.light-mode body {
+    background-color: #f5f5f5 !important;
+    color: #111 !important;
+}
+
+.light-mode header {
+    background-color: #ffffff !important;
+    color: #000 !important;
+}
+
+.light-mode nav a {
+    color: #000 !important;
+}
+
+.light-mode footer {
+    background-color: #ffffff !important;
+    color: #333 !important;
+}
+
+.light-mode .hero-bg {
+    background: linear-gradient(rgba(255, 255, 255, 0.7), rgba(255, 255, 255, 0.9)),
+        url('lizaa.png') center/cover no-repeat;
+    color: black;
+}
+        .heading {
+            font-family: 'Playfair Display', serif;
+        }
+    </style>
+</head>
+
+<body class="bg-zinc-950 text-white min-h-screen flex items-center">
+
+    <!-- HEADER -->
+    <header class="bg-black border-b border-amber-500/30 fixed top-0 w-full z-50">
+        <div class="max-w-7xl mx-auto px-6 py-5 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <div
+                    class="w-11 h-11 bg-gradient-to-br from-amber-400 to-yellow-600 rounded-2xl flex items-center justify-center text-3xl font-bold">
+                    E</div>
+                <div>
+                    <h1 class="heading text-2xl tracking-tighter">ESSA NYARUGUNGA</h1>
+                </div>
+            </div>
+
+            <nav class="hidden md:flex items-center gap-10 text-sm font-medium">
+                <a href="index.html" class="nav-link hover:text-amber-400">HOME</a>
+                <a href="about.html" class="nav-link hover:text-amber-400">ABOUT US</a>
+                <a href="services.html" class="nav-link hover:text-amber-400">OUR SERVICES</a>
+                <a href="contact.html" class="nav-link hover:text-amber-400">CONTACT</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="max-w-md mx-auto w-full px-6 pt-24">
+        <div class="text-center mb-12">
+            <h1 class="heading text-5xl font-bold mb-3">Parents Portal</h1>
+            <p class="text-amber-400">Secure Login</p>
+        </div>
+
+        <div class="bg-zinc-900 p-10 rounded-3xl">
+            <input type="text" placeholder="Student ID or Email"
+                class="w-full bg-black p-5 rounded-2xl mb-6 outline-none border border-transparent focus:border-amber-400">
+            <input type="password" placeholder="Password"
+                class="w-full bg-black p-5 rounded-2xl mb-8 outline-none border border-transparent focus:border-amber-400">
+            <button onclick="alert('Login successful! (Demo)')"
+                class="w-full py-6 bg-amber-400 text-black font-bold rounded-2xl hover:bg-white transition">
+                SIGN IN
+            </button>
+        </div>
+    </div>
+</body>
+
+</html>

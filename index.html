@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ESSA NYARUGUNGA | EDUCATION IS THE KEY TO SUCCESS</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap');
+
+        body {
+            font-family: 'Inter', sans-serif;
+            transition: all 0.5s;
+        }
+
+        .heading {
+            font-family: 'Playfair Display', serif;
+        }
+
+        .hero-bg {
+            background: linear-gradient(rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.9)),
+                url('lizaa.png') center/cover no-repeat;
+        }
+
+        .nav-link {
+            position: relative;
+            transition: all 0.4s;
+        }
+
+        .nav-link:after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -4px;
+            left: 0;
+            background: #d4af37;
+            transition: width 0.4s ease;
+        }
+
+        .nav-link:hover:after {
+            width: 100%;
+        }
+
+        .luxury-card {
+            transition: all 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .luxury-card:hover {
+            transform: translateY(-12px);
+            box-shadow: 0 30px 60px -15px rgba(212, 175, 55, 0.3);
+        }
+        /* LIGHT MODE */
+.light-mode body {
+    background-color: #cc9f3e !important;
+    color: #111 !important;
+}
+
+.light-mode header {
+    background-color: #3f80ab !important;
+    color: #000 !important;
+}
+
+.light-mode nav a {
+    color: #000 !important;
+}
+
+.light-mode footer {
+    background-color: #282168 !important;
+    color: #333 !important;
+}
+
+.light-mode .hero-bg {
+    background: linear-gradient(rgba(83, 12, 86, 0.7), rgba(194, 65, 84, 0.9)),
+        url('lizaa.png') center/cover no-repeat;
+    color: black;
+}
+
+    </style>
+</head>
+
+<body class="bg-zinc-950 text-white" style="background-color: rgb(57, 190, 70);">
+
+    <!-- LUXURY HEADER -->
+    <header class="bg-black/95 backdrop-blur-md border-b border-amber-500/30 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-6 py-5 flex items-center justify-between">
+            <!-- Logo -->
+            <div class="flex items-center gap-3">
+                <div
+                    class="w-12 h-12 bg-gradient-to-br from-amber-300 via-yellow-400 to-amber-600 rounded-2xl flex items-center justify-center text-4xl font-bold shadow-lg shadow-amber-500/50">
+                    E</div>
+                <div>
+                    <h1 class="heading text-2xl tracking-tighter">ESSA NYARUGUNGA</h1>
+                    <p class="text-[10px] text-amber-400 tracking-widest -mt-1">TSS.BETTER.RWANDA• KIGALI</p>
+                </div>
+            </div>
+
+            <!-- Desktop Navigation -->
+            <nav class="hidden md:flex items-center gap-10 text-sm font-medium">
+                <a href="index.html" class="nav-link text-amber-400">HOME</a>
+                <a href="about.html" class="nav-link hover:text-amber-400">ABOUT US</a>
+                <a href="services.html" class="nav-link hover:text-amber-400">OUR SERVICES</a>
+                <a href="contact.html" class="nav-link hover:text-amber-400">CONTACT</a>
+            </nav>
+
+            <div class="flex items-center gap-4">
+                <!-- Theme Toggle -->
+                <button onclick="toggleTheme()" id="themeToggle"
+                    class="w-10 h-10 flex items-center justify-center text-xl hover:text-amber-400 transition">
+                    <i class="fas fa-moon"></i>
+                </button>
+
+                <a href="login.html"
+                    class="px-7 py-3 bg-white text-black font-semibold rounded-full hover:bg-amber-400 hover:text-black transition-all flex items-center gap-2 shadow-lg">
+                    <i class="fas fa-sign-in-alt"></i> LOGIN
+                </a>
+
+                <!-- Mobile Hamburger -->
+                <button onclick="toggleMobileMenu()" class="md:hidden text-3xl">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- MOBILE MENU -->
+        <div id="mobileMenu" class="hidden md:hidden bg-black border-t border-amber-500/30 py-8">
+            <div class="flex flex-col items-center gap-8 text-lg">
+                <a href="index.html" onclick="" class="hover:text-amber-400">HOME</a>
+                <a href="about.html" onclick="" class="hover:text-amber-400">ABOUT US</a>
+                <a href="services.html" onclick="" class="hover:text-amber-400">OUR SERVICES</a>
+                <a href="contact.html" onclick="" class="hover:text-amber-400">CONTACT</a>
+                <a href="login.html" onclick=""
+                    class="bg-amber-400 text-black px-10 py-4 rounded-full">LOGIN TO PORTAL</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero-bg h-screen flex items-center relative" style="     background: linear-gradient(rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.9)),
+                url('lizaa.png') center/cover no-repeat;">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <h1 class="heading text-7xl md:text-[5.5rem] leading-none font-bold mb-6" > ESSA NYARUGUNGA</h1>
+            <p class="text-3xl md:text-4xl text-amber-300 mb-12">Exellence dans l'education</p>
+
+
+        </div>
+        </div>
+    </section>
+
+    <footer class="bg-black py-12 text-center text-sm text-zinc-500 border-t border-amber-500/10">
+        © 2026 ESSA NYARUGUNGA • education is the key to success| Kigali, Rwanda
+    </footer>
+
+    <script>
+        function toggleMobileMenu() {
+    document.getElementById('mobileMenu').classList.toggle('hidden');
+}
+
+function toggleTheme() {
+    const html = document.documentElement;
+    const icon = document.getElementById('themeToggle');
+
+    html.classList.toggle('light-mode');
+
+    if (html.classList.contains('light-mode')) {
+        icon.innerHTML = '<i class="fas fa-sun"></i>';
+    } else {
+        icon.innerHTML = '<i class="fas fa-moon"></i>';
+    }
+}
+        function toggleMobileMenu() {
+            document.getElementById('mobileMenu').classList.toggle('hidden');
+        }
+
+        function toggleTheme() {
+            if (document.documentElement.classList.contains('light-mode')) {
+                document.documentElement.classList.remove('light-mode');
+                document.getElementById('themeToggle').innerHTML = '<i class="fas fa-moon"></i>';
+            } else {
+                document.documentElement.classList.add('light-mode');
+                document.getElementById('themeToggle').innerHTML = '<i class="fas fa-sun"></i>';
+            }
+        }
+
+        // Add this CSS for light mode in <style> if you want full light mode
+        document.documentElement.classList.add('white');
+    </script>
+</body>
+
+</html>
